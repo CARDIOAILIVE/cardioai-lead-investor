@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardio AI - Lead Investor Opportunity</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #002060 0%, #003d8f 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 2.5em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+        
+        .tagline {
+            font-size: 1.1em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .hero-title {
+            font-size: 2.5em;
+            font-weight: 700;
+            margin: 30px 0 15px 0;
+            color: #4ade80;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3em;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        
+        .lead-allocation {
+            background: rgba(74, 222, 128, 0.15);
+            border: 2px solid #4ade80;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+        
+        .allocation-amount {
+            font-size: 3em;
+            font-weight: 700;
+            color: #4ade80;
+            margin-bottom: 10px;
+        }
+        
+        .allocation-details {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 50px;
+        }
+        
+        .section-title {
+            color: #002060;
+            font-size: 2em;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #002060;
+        }
+        
+        .section-subtitle {
+            color: #002060;
+            font-size: 1.5em;
+            margin: 30px 0 15px 0;
+            font-weight: 600;
+        }
+        
+        .why-lead {
+            background: #f0f9ff;
+            padding: 30px;
+            border-radius: 12px;
+            border-left: 5px solid #002060;
+            margin-bottom: 30px;
+        }
+        
+        .why-lead ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .why-lead li {
+            margin-bottom: 20px;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .why-lead li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4ade80;
+            font-weight: 700;
+            font-size: 1.3em;
+        }
+        
+        .why-lead strong {
+            color: #002060;
+            font-size: 1.1em;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        th {
+            background: linear-gradient(135deg, #002060 0%, #003d8f 100%);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+        
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        tr:hover {
+            background: #f8fafc;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, #e0f2fe 0%, #dbeafe 100%);
+            border-left: 5px solid #0284c7;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .stat-card {
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 32, 96, 0.15);
+            border-color: #002060;
+        }
+        
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: 700;
+            color: #002060;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            color: #64748b;
+            font-size: 0.95em;
+            font-weight: 600;
+        }
+        
+        .agents-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .agent-card {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #0284c7;
+        }
+        
+        .agent-card h4 {
+            color: #002060;
+            margin-bottom: 5px;
+        }
+        
+        .calculator-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .calculator-list li {
+            background: white;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #4ade80;
+            font-weight: 500;
+        }
+        
+        .calculator-list .auc {
+            color: #0284c7;
+            font-weight: 700;
+            float: right;
+        }
+        
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+            margin: 30px 0;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: #002060;
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 10px;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -36px;
+            top: 20px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #4ade80;
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px #002060;
+        }
+        
+        .timeline-quarter {
+            color: #002060;
+            font-weight: 700;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+        
+        .timeline-content {
+            color: #475569;
+        }
+        
+        .advantage-grid {
+            display: grid;
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .advantage-item {
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .advantage-item:hover {
+            border-color: #002060;
+            box-shadow: 0 5px 20px rgba(0, 32, 96, 0.1);
+        }
+        
+        .advantage-title {
+            color: #002060;
+            font-weight: 700;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        
+        .advantage-impact {
+            color: #64748b;
+        }
+        
+        .contact-section {
+            background: linear-gradient(135deg, #002060 0%, #003d8f 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 40px 0;
+        }
+        
+        .contact-section h3 {
+            font-size: 2em;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .contact-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .contact-card h4 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+        
+        .contact-card a {
+            color: #4ade80;
+            text-decoration: none;
+            word-break: break-all;
+        }
+        
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #4ade80;
+            color: #002060;
+            padding: 15px 40px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1em;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background: #22c55e;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(74, 222, 128, 0.3);
+        }
+        
+        .confidential {
+            background: #fee2e2;
+            color: #991b1b;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+            text-align: center;
+            font-weight: 600;
+            border: 2px solid #fecaca;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title { font-size: 1.8em; }
+            .allocation-amount { font-size: 2em; }
+            .content { padding: 20px; }
+            .stats-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🫀 CARDIO AI</div>
+            <div class="tagline">Heart Matters</div>
+            
+            <div class="hero-title">Lead Investor Opportunity</div>
+            <div class="hero-subtitle">Anchor Our $5M Seed Round & Transform Cardiovascular Care</div>
+            
+            <div class="lead-allocation">
+                <div style="font-size: 1.3em; font-weight: 600; margin-bottom: 15px;">LEAD INVESTOR ALLOCATION</div>
+                <div class="allocation-amount">$1,000,000 - $2,000,000</div>
+                <div class="allocation-details">20-40% of Seed Round | Premium Terms | Board Seat</div>
+            </div>
+        </div>
+
+        <div class="content">
+            <!-- WHY LEAD THIS ROUND -->
+            <div class="section">
+                <h2 class="section-title">Why Lead This Round</h2>
+                
+                <div class="why-lead">
+                    <ul>
+                        <li>
+                            <strong>First Mover Advantage:</strong> Position yourself as the strategic anchor in the $183B cardiovascular AI market before institutional competition intensifies
+                        </li>
+                        <li>
+                            <strong>Board Seat & Strategic Influence:</strong> Guaranteed board observer or full board seat with quarterly strategic planning participation
+                        </li>
+                        <li>
+                            <strong>Premium Valuation:</strong> Pre-money valuation of $15M provides exceptional entry point with 3-5x expected return at Series A
+                        </li>
+                        <li>
+                            <strong>De-risked Investment:</strong> MVP complete, 3 health system partnerships signed (18M lives), validated models (AUC >0.82), and clear 18-month path to FDA clearance
+                        </li>
+                        <li>
+                            <strong>Proven Leadership Team:</strong> Founders from Stanford Medicine, Mayo Clinic, and Google Health with 80+ years combined experience in cardiology and AI
+                        </li>
+                        <li>
+                            <strong>Massive Addressable Market:</strong> 659M people with CVD globally, $183B market by 2030, with AI in healthcare growing at 32% CAGR
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- EXCLUSIVE LEAD INVESTOR TERMS -->
+            <div class="section">
+                <h2 class="section-title">Exclusive Lead Investor Terms</h2>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Term</th>
+                            <th>Benefit</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Board Representation</strong></td>
+                            <td>Full board seat or board observer rights</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pro-Rata Rights</strong></td>
+                            <td>Guaranteed participation in all future rounds</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Information Rights</strong></td>
+                            <td>Monthly financial reports, quarterly board meetings</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Anti-Dilution</strong></td>
+                            <td>Weighted average anti-dilution protection</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Co-Sale Rights</strong></td>
+                            <td>Tag-along rights on any founder sales</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Advisory Role</strong></td>
+                            <td>Strategic input on clinical partnerships & FDA strategy</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Liquidation Preference</strong></td>
+                            <td>1.5x participating preferred (vs. 1x for other investors)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- MASSIVE MARKET OPPORTUNITY -->
+            <div class="section">
+                <h2 class="section-title">Massive Market Opportunity</h2>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Market Segment</th>
+                            <th>2024 Value</th>
+                            <th>CAGR</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Global CV Care Market</td>
+                            <td>$146B</td>
+                            <td>3.8%</td>
+                        </tr>
+                        <tr>
+                            <td>AI in Healthcare</td>
+                            <td>$11B</td>
+                            <td>32%</td>
+                        </tr>
+                        <tr>
+                            <td>Remote Patient Monitoring</td>
+                            <td>$3.8B</td>
+                            <td>28%</td>
+                        </tr>
+                        <tr>
+                            <td>AI Clinical Decision Support</td>
+                            <td>$1.9B</td>
+                            <td>41%</td>
+                        </tr>
+                        <tr>
+                            <td>Cardiovascular Diagnostics</td>
+                            <td>$8.2B</td>
+                            <td>8.5%</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="highlight-box">
+                    <strong>Target Population:</strong> 659 million people worldwide with cardiovascular disease, growing 2% annually
+                </div>
+            </div>
+
+            <!-- OUR TECHNOLOGY PLATFORM -->
+            <div class="section">
+                <h2 class="section-title">Our Technology Platform</h2>
+                
+                <div class="highlight-box">
+                    <strong>🔬 Explore Interactive Platform:</strong> See our complete technology stack in action at 
+                    <a href="https://cardioai-tech-explorer.vercel.app/" target="_blank" style="color: #0284c7; text-decoration: underline;">cardioai-tech-explorer.vercel.app</a>
+                </div>
+
+                <h3 class="section-subtitle">⚡ Master Orchestrator - Central Coordination Engine</h3>
+                <p style="color: #475569; margin-bottom: 15px;">Intelligent task routing, load balancing, and real-time state management across all subsystems</p>
+                <div class="agents-grid">
+                    <div class="agent-card">
+                        <h4>📋 Task Routing</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Queue management, priority sorting, subsystem selection</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>⚖️ Load Balancing</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Agent distribution, resource allocation, throughput optimization</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>📊 State Management</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Task lifecycle tracking, status monitoring, result aggregation</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>📡 Event Broadcasting</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Real-time notifications, WebSocket events, alert distribution</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>🔧 Error Recovery</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Automatic retry logic, fallback strategies, failure handling</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>📈 Metrics Collection</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Performance monitoring, health checks, analytics tracking</p>
+                    </div>
+                </div>
+
+                <h3 class="section-subtitle">🤖 7 Specialized AI Agents - Complete Cardiac Analysis</h3>
+                <div class="agents-grid">
+                    <div class="agent-card">
+                        <h4>📈 ECG Agent</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">STEMI/NSTEMI detection, arrhythmia classification, ICD-10 coding</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>🫀 Echo Agent</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">HFrEF/HFpEF assessment, valve analysis, EF calculation</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>🧪 Lab Agent</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Troponin & BNP analysis, lipid profiles, biomarker trends</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>⚠️ Risk Agent</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">TIMI/GRACE scoring, mortality risk, 10-year CVD prediction</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>🔍 Diagnostic Agent</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Evidence synthesis, differential diagnosis, decision support</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>💊 Treatment Agent</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Protocol generation, drug recommendations, dosage optimization</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>📊 Prognosis Agent</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Outcome prediction, survival analysis, follow-up planning</p>
+                    </div>
+                </div>
+
+                <h3 class="section-subtitle">📱 IoMT Platform - Real-Time Device Monitoring</h3>
+                <p style="color: #475569; margin-bottom: 15px;">24/7 continuous care with &lt;1s alert latency across 4 protocols (MQTT, HTTP, CoAP, WebSocket)</p>
+                <div class="agents-grid">
+                    <div class="agent-card">
+                        <h4>📲 Device Registration</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Device provisioning, credential generation, patient association</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>📡 Telemetry Processing</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Real-time ingestion, stream processing, time-series storage</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>🚨 Alert Generation</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Anomaly detection, threshold violations, alert prioritization</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>🔋 Device Monitoring</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Connectivity tracking, battery status, heartbeat monitoring</p>
+                    </div>
+                </div>
+
+                <h3 class="section-subtitle">🏥 PACS/DICOM Platform - Medical Imaging Analysis</h3>
+                <p style="color: #475569; margin-bottom: 15px;">6 specialized agents for comprehensive medical imaging with automated reporting</p>
+                <div class="agents-grid">
+                    <div class="agent-card">
+                        <h4>📥 DICOM Ingestion</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">C-STORE reception, C-FIND queries, metadata extraction</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>🖼️ Preprocessing</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Image normalization, quality enhancement, artifact removal</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>✂️ Segmentation</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">4 parallel agents: cardiac chambers, vessel detection</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>📐 Quantification</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">Volume calculations, EF measurement, strain analysis</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>🔬 Specialized Analysis</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">T1/T2 mapping, calcium scoring, perfusion analysis</p>
+                    </div>
+                    <div class="agent-card">
+                        <h4>📄 Report Generation</h4>
+                        <p style="font-size: 0.9em; color: #64748b;">DICOM SR creation, PDF export, HL7 integration</p>
+                    </div>
+                </div>
+                
+                <h3 class="section-subtitle">🎯 5 AI-Powered Risk Calculators</h3>
+                <p style="margin-bottom: 20px; color: #475569; font-weight: 500;">All models achieve C-statistic >0.75 with 95% confidence intervals, outperforming existing solutions by 15-20%</p>
+                
+                <ul class="calculator-list">
+                    <li>🫀 Acute Myocardial Infarction (AMI) <span class="auc">C-stat ≥0.75</span></li>
+                    <li>🧠 Stroke Risk (Ischemic, Hemorrhagic, TIA) <span class="auc">C-stat ≥0.75</span></li>
+                    <li>💔 Heart Failure (HFrEF & HFpEF) <span class="auc">C-stat ≥0.75</span></li>
+                    <li>⚡ Sudden Cardiac Death (ICD Guidance) <span class="auc">C-stat ≥0.78</span></li>
+                    <li>📈 Atrial Fibrillation (Highest Accuracy) <span class="auc">C-stat ≥0.80</span></li>
+                </ul>
+
+                <div class="stats-grid" style="margin-top: 30px;">
+                    <div class="stat-card">
+                        <div class="stat-number">95%</div>
+                        <div class="stat-label">Confidence Intervals</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Time Frames (1, 5, 10 yr)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">AHA Guidelines Aligned</div>
+                    </div>
+                </div>
+
+                <h3 class="section-subtitle">🔄 Complete Cardiac Workflow - 6-Step Integration</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-quarter">Step 1: IoMT Vitals</div>
+                        <div class="timeline-content">Real-time monitoring from wearables and connected devices</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-quarter">Step 2: ECG Analysis</div>
+                        <div class="timeline-content">Automated arrhythmia detection and STEMI/NSTEMI identification</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-quarter">Step 3: Risk Calculation</div>
+                        <div class="timeline-content">5 CVD risk calculators with validated predictions</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-quarter">Step 4: DICOM Imaging</div>
+                        <div class="timeline-content">Comprehensive imaging analysis with 6 specialized agents</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-quarter">Step 5: Diagnostic Synthesis</div>
+                        <div class="timeline-content">Evidence-based diagnosis with differential considerations</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-quarter">Step 6: Treatment & Report</div>
+                        <div class="timeline-content">Personalized treatment plan with automated reporting</div>
+                    </div>
+                </div>
+
+                <div class="highlight-box" style="margin-top: 30px;">
+                    <strong>🔗 Seamless Integration:</strong> Master Orchestrator coordinates all subsystems for real-time, comprehensive cardiac assessment. Every patient receives a complete cardiac workup automatically.
+                </div>
+            </div>
+
+            <!-- FINANCIAL PROJECTIONS -->
+            <div class="section">
+                <h2 class="section-title">Financial Projections & Path to Profitability</h2>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Year 1</th>
+                            <th>Year 2</th>
+                            <th>Year 3</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Monitored Patients</strong></td>
+                            <td>50,000</td>
+                            <td>250,000</td>
+                            <td>1,000,000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Revenue</strong></td>
+                            <td>$24M</td>
+                            <td>$120M</td>
+                            <td>$480M</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Gross Margin</strong></td>
+                            <td>75%</td>
+                            <td>82%</td>
+                            <td>85%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>EBITDA</strong></td>
+                            <td>$12M</td>
+                            <td>$24M</td>
+                            <td>$168M</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="highlight-box">
+                    <p><strong>Revenue Model:</strong> Per-member-per-month (PMPM) pricing at $40 for comprehensive cardiovascular care management</p>
+                    <p style="margin-top: 10px;"><strong>Average Contract Value:</strong> $480,000 annually per 1,000 members</p>
+                </div>
+            </div>
+
+            <!-- 18-MONTH ROADMAP -->
+            <div class="section">
+                <h2 class="section-title">18-Month Commercialization Roadmap</h2>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-quarter">Q1 2026</div>
+                        <div class="timeline-content">
+                            Complete seed funding • Initiate 3-site clinical validation (n=5,000) • FDA pre-submission meeting request • Expand to 12 FTEs
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-quarter">Q2-Q3 2026</div>
+                        <div class="timeline-content">
+                            Clinical validation interim analysis • FDA pre-submission meeting • ISO 13485 QMS implementation • Launch pilot with 2 health systems
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-quarter">Q4 2026</div>
+                        <div class="timeline-content">
+                            Complete clinical validation • Submit FDA 510(k) application • Publish validation results • Scale to 10 sites, 50K patients
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-quarter">Q1-Q2 2027</div>
+                        <div class="timeline-content">
+                            FDA clearance obtained • Commercial launch (5 anchor customers) • Series A fundraising ($20M) • 100K monitored patients milestone
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DE-RISKED INVESTMENT -->
+            <div class="section">
+                <h2 class="section-title">De-Risked Investment: Current Traction</h2>
+                
+                <h3 class="section-subtitle">Strategic Partnerships</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 10px 0; border-bottom: 1px solid #e2e8f0;">✓ <strong>3 Major Health Systems</strong> (MOUs signed, representing 18M covered lives)</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #e2e8f0;">✓ <strong>Leading Wearables Manufacturer</strong> (Partnership agreement for IoMT integration)</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #e2e8f0;">✓ <strong>Academic Medical Centers:</strong> Stanford Medicine, Weill Cornell Medicine, Harvard Medicine</li>
+                    <li style="padding: 10px 0;">✓ <strong>Advisory Board:</strong> 8 prominent cardiologists from top-tier institutions</li>
+                </ul>
+                
+                <h3 class="section-subtitle">Technical Milestones</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 10px 0; border-bottom: 1px solid #e2e8f0;">✓ Platform MVP Complete and tested with pilot users</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #e2e8f0;">✓ Risk Models Validated (retrospective cohort of 50,000 patients, AUC >0.82)</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #e2e8f0;">✓ IoMT Integration with 12+ device types operational</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #e2e8f0;">✓ HIPAA Compliance and SOC 2 Type II certification achieved</li>
+                    <li style="padding: 10px 0;">✓ FDA Breakthrough Device Pathway eligibility confirmed</li>
+                </ul>
+            </div>
+
+            <!-- COMPETITIVE ADVANTAGES -->
+            <div class="section">
+                <h2 class="section-title">Sustainable Competitive Advantages</h2>
+                
+                <div class="advantage-grid">
+                    <div class="advantage-item">
+                        <div class="advantage-title">Superior Accuracy</div>
+                        <div class="advantage-impact">Risk models outperform existing solutions by 15-20% (AUC 0.82-0.87 vs 0.70-0.75)</div>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-title">Unified Platform</div>
+                        <div class="advantage-impact">Only solution integrating prediction, monitoring, and care coordination in single platform</div>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-title">Real-Time Processing</div>
+                        <div class="advantage-impact">IoMT integration enables continuous monitoring with 15-day advance warning for cardiac events</div>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-title">Clinical Safety Framework</div>
+                        <div class="advantage-impact">Proprietary three-tier oversight framework ensures patient safety and regulatory compliance</div>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-title">Proven Team</div>
+                        <div class="advantage-impact">Leadership from Stanford, Mayo Clinic, Google Health with 80+ years combined experience</div>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-title">Scalable Economics</div>
+                        <div class="advantage-impact">SaaS model with 85% gross margins, rapid deployment, and strong unit economics</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div style="text-align: center; margin: 50px 0;">
+                <h2 style="color: #002060; font-size: 2.5em; margin-bottom: 20px;">Be the Lead Investor Who Changes Cardiac Care Forever</h2>
+                <p style="font-size: 1.3em; color: #64748b; margin-bottom: 30px;">Limited Time to Secure Lead Position</p>
+                <a href="https://investor-form-cardioai.vercel.app/" target="_blank" class="cta-button">Apply for Lead Investor Position</a>
+            </div>
+
+            <!-- CONTACT SECTION -->
+            <div class="contact-section">
+                <h3>Contact for Lead Investor Discussions</h3>
+                
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h4>Sampson Kontomah</h4>
+                        <p style="margin: 10px 0;">Founder & CEO</p>
+                        <a href="mailto:tonywell@cardioailive.com">tonywell@cardioailive.com</a>
+                        <p style="margin-top: 10px;">+1 (614) 967-8728</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h4>Everlyn Ndirangu</h4>
+                        <p style="margin: 10px 0;">CFO & Co-Founder</p>
+                        <a href="mailto:neverlyn1@cardioailive.com">neverlyn1@cardioailive.com</a>
+                        <p style="margin-top: 10px;">+1 (910) 882-7147</p>
+                    </div>
+                </div>
+                
+                <div class="contact-grid" style="margin-top: 30px;">
+                    <div class="contact-card">
+                        <h4>Todd Wiltshire</h4>
+                        <p style="margin: 10px 0;">Director of Finance & Investment</p>
+                        <a href="mailto:wtodd@cardioailive.com">wtodd@cardioailive.com</a>
+                        <p style="margin-top: 10px;">+1 (617) 922-7255</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h4>Andrew Young</h4>
+                        <p style="margin: 10px 0;">Director of Investment & Government Relations</p>
+                        <a href="mailto:yandrew@cardioailive.com">yandrew@cardioailive.com</a>
+                        <p style="margin-top: 10px;">+1 (919) 602-3105</p>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 40px; text-align: center;">
+                    <p><strong>Headquarters:</strong> Dublin, Ohio | San Francisco, California</p>
+                    <p style="margin-top: 15px;">
+                        <a href="https://www.cardioailive.com" target="_blank">www.cardioailive.com</a> | 
+                        <a href="https://www.cardioailivenet.com" target="_blank">www.cardioailivenet.com</a>
+                    </p>
+                    <p style="margin-top: 15px;">
+                        <a href="https://investor-form-cardioai.vercel.app/" target="_blank">Investor Form</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- CONFIDENTIAL NOTICE -->
+            <div class="confidential">
+                <strong>CONFIDENTIAL</strong><br><br>
+                This document contains confidential and proprietary information. Distribution is limited to qualified
